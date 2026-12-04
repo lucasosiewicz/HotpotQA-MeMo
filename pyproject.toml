@@ -1,0 +1,39 @@
+[project]
+name = "hotpotqa-memo"
+version = "0.1.0"
+description = "MeMo architecture experiments using HotpotQA"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "torch",
+    "torchvision",
+    "unsloth[huggingface]",
+    "bitsandbytes>=0.45.5,!=0.46.0,!=0.48.0 ; sys_platform == 'win32' or sys_platform == 'linux'",
+    "datasets",
+    "mlflow",
+    "pyyaml",
+    "python-dotenv",
+    "pandas",
+    "numpy",
+    "scikit-learn",
+]
+
+[tool.uv.sources]
+torch = [
+    { index = "pytorch-cu130", marker = "sys_platform == 'win32'" },
+]
+torchvision = [
+    { index = "pytorch-cu130", marker = "sys_platform == 'win32'" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]

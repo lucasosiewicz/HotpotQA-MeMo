@@ -1,0 +1,7 @@
+memory:
+  model_name: Qwen/Qwen2.5-0.5B-Instruct
+  trainable: true
+
+executive:
+  model_name: null
+  trainable: false
