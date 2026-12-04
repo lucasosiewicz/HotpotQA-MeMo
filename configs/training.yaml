@@ -7,4 +7,3 @@ training:
 
 tracking:
   experiment_name: memo-hotpotqa
-  tracking_uri: sqlite:///mlflow.db
