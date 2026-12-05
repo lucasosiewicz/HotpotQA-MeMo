@@ -2,6 +2,10 @@
 
 Experiments comparing RAG and MeMo on HotpotQA.
 
+## Dataset
+
+[HotpotQA](https://hotpotqa.github.io/) in the distractor setting (`train` and `validation`). The download script loads [`hotpotqa/hotpot_qa`](https://huggingface.co/datasets/hotpotqa/hotpot_qa) from the Hugging Face Hub. The dataset is described in [Yang et al., HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering (EMNLP 2018)](https://arxiv.org/abs/1809.09600).
+
 The repository currently provides the local runtime: a Python environment (`uv`, Python 3.13) and an MLflow stack (PostgreSQL, S3-compatible artifact storage, MLflow server).
 
 ## Requirements

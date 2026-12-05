@@ -1,0 +1,1 @@
+DATA_CONFIG_PATH = 'hotpotqa_memo\configs\data.yaml'

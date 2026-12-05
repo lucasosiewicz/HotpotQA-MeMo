@@ -1,9 +1,0 @@
-dataset:
-  name: hotpotqa
-  configuration: distractor
-  cache_dir: data/raw
-  processed_dir: data/processed
-
-  splits:
-    - train
-    - validation
