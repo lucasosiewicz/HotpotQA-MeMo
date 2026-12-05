@@ -1227,7 +1227,7 @@ wheels = [
 [[package]]
 name = "hotpotqa-memo"
 version = "0.1.0"
-source = { virtual = "." }
+source = { editable = "." }
 dependencies = [
     { name = "bitsandbytes", marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
     { name = "datasets" },
